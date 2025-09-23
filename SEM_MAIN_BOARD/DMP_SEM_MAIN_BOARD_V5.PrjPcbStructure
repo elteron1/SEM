@@ -1,0 +1,4 @@
+Record=TopLevelDocument|FileName=Ethernet_schematics.SchDoc|SheetNumber=3
+Record=NoMainPathDocument|SourceDocument=Ethernet_schematics.SchDoc|FileName=MCU_Schematics.SchDoc|SheetNumber=1
+Record=NoMainPathDocument|SourceDocument=Ethernet_schematics.SchDoc|FileName=Regulator_schematics.SchDoc|SheetNumber=2
+Record=NoMainPathDocument|SourceDocument=Ethernet_schematics.SchDoc|FileName=SD_Card_memory_schematics.SchDoc|SheetNumber=4
